@@ -1,0 +1,11 @@
+# Build artifacts and temporary staging files
+build/
+*.exe
+*.obj
+*.o
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+~$*.pptx
+~$*.docx
